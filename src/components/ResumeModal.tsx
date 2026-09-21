@@ -95,7 +95,7 @@ ${PROJECTS_DATA.map((p) => `- ${p.title} (${p.technologies.join(', ')}): ${p.des
 
             <div className="flex flex-wrap items-center gap-2">
               <a
-                href="/Divyansh_Sharma_Resume.md"
+                href={`${import.meta.env.BASE_URL}Divyansh_Sharma_Resume.md`}
                 download="Divyansh_Sharma_Resume.md"
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 text-xs font-mono border border-cyan-500/30 cursor-pointer transition-colors"
                 title="Download Resume Markdown file"
@@ -105,7 +105,7 @@ ${PROJECTS_DATA.map((p) => `- ${p.title} (${p.technologies.join(', ')}): ${p.des
               </a>
 
               <a
-                href="/Divyansh_Sharma_Resume.txt"
+                href={`${import.meta.env.BASE_URL}Divyansh_Sharma_Resume.txt`}
                 download="Divyansh_Sharma_Resume.txt"
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-mono border border-slate-700 cursor-pointer transition-colors"
                 title="Download Plain Text file"

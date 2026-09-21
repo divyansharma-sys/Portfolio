@@ -49,6 +49,30 @@ export const PROJECTS_DATA: Project[] = [
     liveUrl: 'https://divyansharma-sys.github.io/e-commerce-web/',
     accentColor: '#14b8a6', // teal-500
     completionYear: '2024',
+  },
+  {
+    id: 'chat-app',
+    title: 'Real-Time Chat Application',
+    subtitle: 'Interactive Messaging Platform',
+    description: 'A dynamic, real-time chat application built to facilitate seamless communication. Features a modern, responsive user interface and instant message delivery.',
+    category: 'frontend',
+    technologies: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS'],
+    features: [
+      'Real-time instant messaging interface',
+      'Modern and responsive chat layout',
+      'Optimized performance and seamless transitions',
+    ],
+    backendHighlights: [
+      'Real-time WebSocket integration for instant messaging',
+    ],
+    frontendHighlights: [
+      'Dynamic state management for chat threads',
+      'Mobile-first responsive design for cross-device compatibility',
+    ],
+    githubUrl: 'https://github.com/divyansharma-sys/chat-app',
+    liveUrl: 'https://divyansharma-sys.github.io/chat-app/',
+    accentColor: '#8b5cf6',
+    completionYear: '2024',
   }
 ];
 
