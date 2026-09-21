@@ -24,6 +24,32 @@ export const PERSONAL_INFO = {
 
 export const PROJECTS_DATA: Project[] = [
   {
+    id: 'hell-energy-telemetry',
+    title: 'HELL ENERGY // Unleash The Power',
+    subtitle: 'Tactical 3D WebGL Product Experience & Telemetry Matrix',
+    description: 'An immersive, high-octane 3D product showcase and crate ordering platform inspired by tactical HUD telemetry. Features real-time WebGL 3D rendering with Three.js, ambient multi-layered video, dynamic crate customizer, and client-side form validation.',
+    category: 'frontend',
+    technologies: ['Three.js', 'WebGL', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Audio & Video API'],
+    features: [
+      'Interactive 3D WebGL rotating can visualization powered by Three.js',
+      'Tactical cybernetic HUD aesthetic with dark/light mode toggle and telemetry stats',
+      'Dynamic crate builder and shopping cart system with real-time price computations',
+      'Order details modal with client-side input validation and error handling',
+    ],
+    backendHighlights: [
+      'GPU-accelerated WebGL rendering pipeline with custom shaders and responsive canvas scaling',
+      'Modular client architecture optimized for high-performance 60fps animations',
+    ],
+    frontendHighlights: [
+      'Engineered cybernetic HUD interfaces using CSS3, custom typography, and glassmorphism',
+      'Interactive views including Combat Zones, Reviews Matrix, and live telemetry badges',
+    ],
+    githubUrl: 'https://github.com/divyansharma-sys/Hell',
+    liveUrl: 'https://divyansharma-sys.github.io/Hell/',
+    accentColor: '#ef4444',
+    completionYear: '2024',
+  },
+  {
     id: 'aura-sound-ecommerce',
     title: 'Aura Sound E-Commerce',
     subtitle: "India's Leading Lifestyle Audio & Wearables Brand",
