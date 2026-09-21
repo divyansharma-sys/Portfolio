@@ -27,3 +27,6 @@ html {
   background: #334155;
 }
 
+@media print {
+  header, nav, main, footer { display: none !important; }
+}

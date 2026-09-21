@@ -291,7 +291,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="px-2 py-0.5 rounded bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 text-[10px]">
-                      BCA 2024
+                      BCA (2023-2026)
                     </span>
                   </div>
                 </div>

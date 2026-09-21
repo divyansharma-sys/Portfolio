@@ -30,6 +30,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
     window.print();
   };
 
+
   const copyPlainTextResume = () => {
     const text = `
 DIVYANSH SHARMA
@@ -78,6 +79,7 @@ ${PROJECTS_DATA.map((p) => `- ${p.title} (${p.technologies.join(', ')}): ${p.des
 
         {/* Resume Container Card */}
         <motion.div
+          id="resume-modal-card"
           initial={{ opacity: 0, scale: 0.95, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 20 }}
@@ -95,23 +97,13 @@ ${PROJECTS_DATA.map((p) => `- ${p.title} (${p.technologies.join(', ')}): ${p.des
 
             <div className="flex flex-wrap items-center gap-2">
               <a
-                href={`${import.meta.env.BASE_URL}Divyansh_Sharma_Resume.md`}
-                download="Divyansh_Sharma_Resume.md"
+                href={`${(import.meta as any).env?.BASE_URL || './'}Divyansh_Sharma_Resume.pdf`}
+                download="Divyansh_Sharma_Resume.pdf"
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 text-xs font-mono border border-cyan-500/30 cursor-pointer transition-colors"
-                title="Download Resume Markdown file"
+                title="Direct Download PDF"
               >
                 <Download className="w-3.5 h-3.5" />
-                <span>Download .MD</span>
-              </a>
-
-              <a
-                href={`${import.meta.env.BASE_URL}Divyansh_Sharma_Resume.txt`}
-                download="Divyansh_Sharma_Resume.txt"
-                className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-mono border border-slate-700 cursor-pointer transition-colors"
-                title="Download Plain Text file"
-              >
-                <Download className="w-3.5 h-3.5" />
-                <span>Download .TXT</span>
+                <span>Download PDF</span>
               </a>
 
               <button

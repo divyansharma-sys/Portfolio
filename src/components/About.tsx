@@ -68,7 +68,7 @@ export const About: React.FC = () => {
             <GraduationCap className="w-5 h-5 text-cyan-400" />
             <div className="text-left">
               <p className="text-xs font-semibold text-white">Bachelor of Computer Applications</p>
-              <p className="text-[11px] font-mono text-slate-400">Class of 2024 · Computer Science Core</p>
+              <p className="text-[11px] font-mono text-slate-400">2023-2026 · Computer Science Core</p>
             </div>
           </div>
         </div>
@@ -99,7 +99,7 @@ export const About: React.FC = () => {
                 { label: 'Primary Stack', val: 'Django + React' },
                 { label: 'API Style', val: 'RESTful / DRF' },
                 { label: 'Security', val: 'JWT / RBAC' },
-                { label: 'Degree', val: 'BCA (2024)' },
+                { label: 'Degree', val: 'BCA (2023-2026)' },
               ].map((item, idx) => (
                 <div key={idx} className="p-3 rounded-lg bg-slate-900/60 border border-slate-800/80">
                   <span className="text-[11px] font-mono text-slate-400 block uppercase">{item.label}</span>
